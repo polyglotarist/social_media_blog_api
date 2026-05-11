@@ -1,0 +1,16 @@
+target/
+h2/
+history_log.txt
+testCases_log.txt
+restructure_tmp/
+restructured_labs/
+.revature/tmp
+.vscode
+.idea/
+*.iml
+.DS_Store
+*.class
+*.log
+.settings/
+.classpath
+.factorypath
